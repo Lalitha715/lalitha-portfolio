@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lalitha C | Portfolio</title>
+    <link rel="icon" href="favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2 class="logo">Lalitha C</h2>
+
+        <div class="menu-icon" onclick="toggleMenu()">☰</div>
+
+        <ul id="menuList">
+            <li><a href="#home" onclick="closeMenu()">Home</a></li>
+            <li><a href="#about" onclick="closeMenu()">About</a></li>
+            <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
+            <li><a href="#certifications" onclick="closeMenu()">Certifications</a></li>
+            <li><a href="#internship" onclick="closeMenu()">Internship</a></li>
+            <li><a href="#projects" onclick="closeMenu()">Projects</a></li>
+            <li><a href="#education" onclick="closeMenu()">Education</a></li>
+            <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+        </ul>
+
+        
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <canvas id="particles"></canvas>
+
+    <div class="hero-text">
+        <h1>Hi, I'm <span>Lalitha C</span></h1>
+        <h2><span id="typing"></span></h2>
+        <p>Fresher Software Developer passionate about Web and Android Development.</p>
+
+        <a href="resume.pdf" download class="btn">Download Resume</a>
+        <a href="#contact" class="btn outline">Contact Me</a>
+    </div>
+</section>
+
+<section id="about" class="reveal">
+    <h2>About Me</h2>
+    <p>
+        I am a Computer Science and Engineering graduate with hands-on experience
+        in Web Development and Android Application Development. I enjoy building
+        user-friendly applications using Java, React.js, Node.js and databases.
+    </p>
+</section>
+
+<section id="skills" class="reveal">
+    <h2>Technical Skills</h2>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <h3>Programming</h3>
+            <p>Java</p>
+            <p>Python</p>
+            <p>C</p>
+            <p>C++</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Web Development</h3>
+            <p>HTML</p>
+            <p>CSS</p>
+            <p>JavaScript</p>
+            <p>React.js</p>
+            <p>Node.js</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Database</h3>
+            <p>MS SQL Server</p>
+            <p>PostgreSQL</p>
+            <p>Firebase</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Mobile Development</h3>
+            <p>Android Studio</p>
+            <p>Java Android</p>
+            <p>XML</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Tools</h3>
+            <p>Git</p>
+            <p>GitHub</p>
+            <p>VS Code</p>
+            <p>Postman</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Soft Skills</h3>
+            <p>Problem Solving</p>
+            <p>Team Work</p>
+            <p>Communication</p>
+            <p>Quick Learning</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="certifications" class="reveal">
+    <h2>Courses & Certifications</h2>
+
+    <div class="cert-grid">
+
+        <div class="cert-card">
+            <h3>Python for Data Analysis</h3>
+            <p>Pandas, NumPy & Matplotlib</p>
+        </div>
+
+        <div class="cert-card">
+            <h3>Introduction to Frontend Development</h3>
+            <p>HTML, CSS & JavaScript Fundamentals</p>
+        </div>
+
+        <div class="cert-card">
+            <h3>Python Full Stack Development</h3>
+            <p>Frontend, Backend & Database Concepts</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="internship" class="reveal">
+    <h2>Internship</h2>
+
+    <div class="card">
+        <h3>Full Stack Mobile App Development Intern</h3>
+        <p><b>Company:</b> Iconix Software Solution</p>
+        <p><b>Duration:</b> 1 Month</p>
+        <p>
+            Worked on Android application development using Java and Android Studio.
+            Learned UI design, activity navigation, and mobile app development concepts.
+        </p>
+    </div>
+</section>
+
+<section id="projects" class="reveal">
+    <h2>Projects</h2>
+
+    <div class="project-container">
+
+        <div class="card project-card">
+            <h3>Expense Tracker</h3>
+            <p>Web app to manage income, expenses, balance and transaction history.</p>
+            <p><b>Tech:</b> HTML, CSS, JS, Node.js, MS SQL</p>
+        </div>
+
+        <div class="card project-card">
+            <h3>TutyPotrait Website</h3>
+            <p>A responsive website for a portrait photography business.</p>
+            <p><b>Tech:</b> HTML, CSS, JavaScript</p>
+        </div>
+
+        <div class="card project-card">
+            <h3>Cravio Food Delivery System</h3>
+            <p>Multi-restaurant food ordering system with admin dashboard.</p>
+            <p><b>Tech:</b> React.js, Hasura, PostgreSQL</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="education" class="reveal">
+    <h2>Education</h2>
+
+    <div class="card">
+        <h3>B.E Computer Science and Engineering</h3>
+        <p>Holycross Engineering College</p>
+        <p>CGPA: 8.17</p>
+        <p>2022 - 2026</p>
+    </div>
+</section>
+
+<section id="contact" class="reveal">
+    <h2>Contact Me</h2>
+
+    <div class="contact-info">
+
+        <div class="card">
+            <h3>📧 Email</h3>
+            <p>
+                <a href="mailto:lalithacs76@gmail.com">
+                    lalithacs76@gmail.com
+                </a>
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>📞 Phone</h3>
+            <p>
+                <a href="tel:+919876543210">
+                    +91 86675 21354
+                </a>
+            </p>
+        </div>
+
+
+        <div class="card">
+            <h3>💻 GitHub</h3>
+            <p>
+                <a href="https://github.com/Lalitha715" target="_blank">
+                    github.com/Lalitha715
+                </a>
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🔗 LinkedIn</h3>
+            <p>
+                <a href="https://www.linkedin.com/in/lalitha-chandrasekaran" target="_blank">
+                    www.linkedin.com/in/lalitha-chandrasekaran
+
+                </a>
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Lalitha C | Software Developer</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
